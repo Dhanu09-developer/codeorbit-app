@@ -75,18 +75,21 @@ Output: [1,2]
       status: "pass",
       input: "[2,7,11,15], 9",
       expected: "[0,1]",
+      output: "[0,1]",
       description: "Basic test case",
     },
     {
       status: "pass",
       input: "[3,2,4], 6",
       expected: "[1,2]",
+      output: "[1,2]",
       description: "Another basic case",
     },
     {
       status: "pass",
       input: "[3,3], 6",
       expected: "[0,1]",
+      output: "[0,1]",
       description: "Duplicate elements",
     },
   ];
@@ -100,12 +103,14 @@ Output: [1,2]
           input: "[2,7,11,15], 9",
           output: "[0,1]",
           expected: "[0,1]",
+          description: "Basic test case",
         },
         {
           status: "pass",
           input: "[3,2,4], 6",
           output: "[1,2]",
           expected: "[1,2]",
+          description: "Another basic case",
         },
         {
           status: "fail",
