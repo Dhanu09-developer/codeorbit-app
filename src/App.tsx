@@ -26,16 +26,16 @@ function App() {
   return (
     <Router>
       <div className={`min-h-screen ${darkMode ? "dark" : ""}`}>
-        <div className="flex bg-background text-foreground min-h-screen">
-          {/* Navigation Sidebar */}
+        <div className="bg-background text-foreground min-h-screen">
+          {/* Top Navigation */}
           <Navigation />
 
           {/* Main Content Area */}
-          <div className="flex-1 lg:ml-64">
+          <div className="pt-16">
             {/* Theme Toggle */}
             <button
               onClick={() => setDarkMode(!darkMode)}
-              className="fixed top-4 right-4 z-50 p-3 rounded-full glassmorphism hover:scale-110 transition-transform"
+              className="fixed top-20 right-4 z-50 p-3 rounded-full glassmorphism hover:scale-110 transition-transform"
             >
               {darkMode ? (
                 <Sun className="w-5 h-5" />
