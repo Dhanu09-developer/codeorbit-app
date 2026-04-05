@@ -1,4 +1,4 @@
-# NeXT - AI-Powered DSA Learning Platform
+# CodeOrbit - AI-Powered DSA Learning Platform
 
 A modern, professional, AI-powered EdTech web application for Data Structures & Algorithms learning and personalized coding practice.
 
