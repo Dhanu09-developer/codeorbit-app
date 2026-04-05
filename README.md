@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeOrbit - AI-Powered DSA Learning Platform
 
 A modern, professional, AI-powered EdTech web application for Data Structures & Algorithms learning and personalized coding practice.
@@ -54,3 +55,6 @@ src/
 ## Build & Deploy
 
 The application is configured for deployment on Netlify with automatic builds on push to main branch.
+=======
+# codeorbit-app
+>>>>>>> 7c3687ef2f21ab9119b4d217a77dba9ec4975653
